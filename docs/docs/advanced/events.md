@@ -87,6 +87,9 @@ checked, if **Ask a Fallback Resolver** is enabled (off by default):
   outside the EU, XI, GB and CH).
 - `source_unavailable`: VIES, HMRC or UID did not answer.
 
+A resolver may send the country code and VAT number to its own service.
+Merchants should know where that data goes before turning the setting on.
+
 The event name has no vendor prefix on purpose. Any module can answer
 it, and any VAT module can dispatch it.
 
